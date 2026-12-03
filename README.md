@@ -1,6 +1,6 @@
 # Support and privacy site: What Key Am I Singing In
 
-The public support and privacy pages for the iPhone app in `../DEV_SingingKey` (bundle `com.mediavanity.singingkey`).
+The public support and privacy pages for the iPhone app in `../LIVE_SingingKey` (bundle `com.mediavanity.singingkey`).
 Apple needs a support URL and a privacy policy URL in the App Store listing.
 
 Planned (not built yet, 2026-12-01): `index.html` (what the app does, how to get a clear answer, contact),
